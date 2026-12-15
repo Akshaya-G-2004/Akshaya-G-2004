@@ -83,7 +83,7 @@ I enjoy exploring new technologies, experimenting with AI tools, solving practic
 ## 💼 Professional Experience
 
 ### 🚀 AI Software Developer Intern | Suvidha AI
-📍 Bengaluru, India | June 2026 – Present
+📍 Bengaluru, India | June 2026 – Oct 2026
 
 - Supported full-stack development and testing for an AI-powered tax and accounting platform.
 - Contributed across frontend, backend and application workflows.
